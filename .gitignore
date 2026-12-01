@@ -1,0 +1,5 @@
+# Build output: recreated by CMake
+build/
+
+# clangd's index cache
+.cache/
